@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Query</title>
+<style>
+body {
+background-color: magenta; /* Default = big screens */
+}
+/* This runs ONLY when screen is 557px wide or smaller */
+@media screen and (max-width: 557px) {
+body {
+background-color: rgb(24, 91, 130); /* Dark blue for phones */
+}
+}
+</style>
+</head>
+<body>
+<h2>Media Query Example</h2>
+<p>Resize the browser window to see the background color change.</p>
+</body>
+</html>
